@@ -73,8 +73,8 @@ importers:
         specifier: 10.78.0
         version: 10.78.0(react@19.3.1)
       '@tabler/icons-react':
-        specifier: 3.55.0
-        version: 3.55.0(react@19.3.1)
+        specifier: 3.56.0
+        version: 3.56.0(react@19.3.1)
       chroma-js:
         specifier: 3.3.0
         version: 3.3.0
@@ -89,7 +89,7 @@ importers:
         version: 11.2.14
       jotai:
         specifier: 2.20.3
-        version: 2.20.3(@babel/core@7.29.17)(@babel/template@8.1.5)(@types/react@19.3.3)(react@19.3.1)
+        version: 2.20.3(@babel/core@8.1.5)(@babel/template@8.1.5)(@types/react@19.3.3)(react@19.3.1)
       radash:
         specifier: 12.1.1
         version: 12.1.1
@@ -188,11 +188,11 @@ importers:
         specifier: 8.3.18
         version: 8.3.18(react@19.3.1)
       '@tabler/icons-react':
-        specifier: 3.55.0
-        version: 3.55.0(react@19.3.1)
+        specifier: 3.56.0
+        version: 3.56.0(react@19.3.1)
       next:
         specifier: 16.5.1
-        version: 16.5.1(@babel/core@8.1.5)(@types/node@25.9.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.1(@babel/core@7.29.17)(@types/node@25.9.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -2555,13 +2555,13 @@ packages:
   '@swc/types@0.1.28':
     resolution: {integrity: sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==}
 
-  '@tabler/icons-react@3.55.0':
-    resolution: {integrity: sha512-TP9yU6JrXBeVbgf3u7nqBR9qKZCetn+alXJFd+JU7KmNVefabQbnmVLzsvXnM0FTFP/a7P35jZQUN+QTLALdfw==}
+  '@tabler/icons-react@3.56.0':
+    resolution: {integrity: sha512-YIzr33dLNf1o7z1nOa+m53BbW7bHmI4V2BnKiTBmBadHk5YlSmMfcDsnbrtGlL0ZkwhAjwltN4rLtG6o6COZxg==}
     peerDependencies:
       react: '>= 16'
 
-  '@tabler/icons@3.55.0':
-    resolution: {integrity: sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg==}
+  '@tabler/icons@3.56.0':
+    resolution: {integrity: sha512-kQ5lou/qy7PxE6DekLxGWC/DV9F2OXEwDBQ/RhSc7NbB/XvZijZBLFGLHvPJRcKabqjKgCkR3VhbasZe1eaM9w==}
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -8102,12 +8102,12 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@tabler/icons-react@3.55.0(react@19.3.1)':
+  '@tabler/icons-react@3.56.0(react@19.3.1)':
     dependencies:
-      '@tabler/icons': 3.55.0
+      '@tabler/icons': 3.56.0
       react: 19.3.1
 
-  '@tabler/icons@3.55.0': {}
+  '@tabler/icons@3.56.0': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -10131,9 +10131,9 @@ snapshots:
 
   jose@6.3.0: {}
 
-  jotai@2.20.3(@babel/core@7.29.17)(@babel/template@8.1.5)(@types/react@19.3.3)(react@19.3.1):
+  jotai@2.20.3(@babel/core@8.1.5)(@babel/template@8.1.5)(@types/react@19.3.3)(react@19.3.1):
     optionalDependencies:
-      '@babel/core': 7.29.17
+      '@babel/core': 8.1.5
       '@babel/template': 8.1.5
       '@types/react': 19.3.3
       react: 19.3.1
@@ -10311,7 +10311,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@16.5.1(@babel/core@8.1.5)(@types/node@25.9.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.1(@babel/core@7.29.17)(@types/node@25.9.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.1
       '@next/safe-image-optimization': 0.0.5
@@ -10321,7 +10321,7 @@ snapshots:
       postcss: 8.5.23
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      styled-jsx: 5.1.6(@babel/core@8.1.5)(react@19.3.1)
+      styled-jsx: 5.1.6(@babel/core@7.29.17)(react@19.3.1)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.5.1
       '@next/swc-darwin-x64': 16.5.1
@@ -11210,12 +11210,12 @@ snapshots:
     dependencies:
       anynum: 1.0.1
 
-  styled-jsx@5.1.6(@babel/core@8.1.5)(react@19.3.1):
+  styled-jsx@5.1.6(@babel/core@7.29.17)(react@19.3.1):
     dependencies:
       client-only: 0.0.1
       react: 19.3.1
     optionalDependencies:
-      '@babel/core': 8.1.5
+      '@babel/core': 7.29.17
 
   sugarss@5.0.2(postcss@8.5.34):
     dependencies:
