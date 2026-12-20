@@ -15,8 +15,8 @@ importers:
         specifier: 9.39.5
         version: 9.39.5(jiti@2.7.0)
       wrangler:
-        specifier: 4.174.0
-        version: 4.174.0(@types/node@25.9.13)
+        specifier: 4.175.0
+        version: 4.175.0(@types/node@25.9.13)
 
   functions:
     dependencies:
@@ -89,7 +89,7 @@ importers:
         version: 11.2.15
       jotai:
         specifier: 2.20.3
-        version: 2.20.3(@babel/core@8.1.7)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
+        version: 2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
       radash:
         specifier: 12.1.1
         version: 12.1.1
@@ -192,7 +192,7 @@ importers:
         version: 3.59.0(react@19.3.1)
       next:
         specifier: 16.5.2
-        version: 16.5.2(@babel/core@7.29.19)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.2(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -857,8 +857,8 @@ packages:
   '@cloudflare/workers-types@5.20261210.1':
     resolution: {integrity: sha512-Vd0mQBI15mjxeXNt8Md6pALkdVQmVoMzN96TEFQscaku8O//kbYFBQI9KDLMPFNZs2sEFutGhwWgYiS0sfgsGg==}
 
-  '@cloudflare/workers-utils@0.65.0':
-    resolution: {integrity: sha512-40zHUW3M2Ep/4o8RABeXnYro+q7AH0O4pEPWTm/CjZmykcgILg88m9/WqbavKsypAeE72OB57is5htlYw7ku9w==}
+  '@cloudflare/workers-utils@0.66.0':
+    resolution: {integrity: sha512-2klezv/NMCoPS1wwHNhBFigKkp/ChoYrUIYZZrcZl4nvfTYIBmlkzTWuCeKYjgpdhJ9+Rc9S93Zk1ikqN2BRwg==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       vitest: ^4.1.0 || ^5.0.0
@@ -4536,8 +4536,8 @@ packages:
     resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
     engines: {node: '>=4'}
 
-  miniflare@5.20261210.0:
-    resolution: {integrity: sha512-qATBxbLkP/KME6jti28OziYu9PAIbVhbFVmrY4SAbWfl1dkgWC2xKlekh5LzflY5QxROwqq/rsf6FMbrEtyB+w==}
+  miniflare@5.20261210.1:
+    resolution: {integrity: sha512-99I5jhJJ+bUEbyVu/oZDpn3nPygYVetOg7HzWEqIKDQn2lC5wvJ7oAxSMl0IoZ1Yk4ELrCa2PXDtsAm/GGR8NQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -5763,8 +5763,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  wrangler@4.174.0:
-    resolution: {integrity: sha512-LDSclEvIBjB95L6TlqHBVNeeMdage0hbI8ojgqPLLaDgKBWS+QrjFup/32FzbMsgM2Dx4t854ra5ldEXQpOdVg==}
+  wrangler@4.175.0:
+    resolution: {integrity: sha512-tUPQf16fLCQk/JtsgVz5PksgL3+5xTbHek/pxw/PgJ4zxWA2KCUdKDiEZKlwvOIP6FYgBx9Y/EtmzJSnjIkFkQ==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -6661,7 +6661,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261210.1': {}
 
-  '@cloudflare/workers-utils@0.65.0':
+  '@cloudflare/workers-utils@0.66.0':
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       chalk: 5.3.0
@@ -10154,9 +10154,9 @@ snapshots:
 
   jose@6.3.1: {}
 
-  jotai@2.20.3(@babel/core@8.1.7)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1):
+  jotai@2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1):
     optionalDependencies:
-      '@babel/core': 8.1.7
+      '@babel/core': 7.29.19
       '@babel/template': 8.1.5
       '@types/react': 19.3.4
       react: 19.3.1
@@ -10295,7 +10295,7 @@ snapshots:
 
   min-indent@1.0.1: {}
 
-  miniflare@5.20261210.0(@types/node@25.9.13):
+  miniflare@5.20261210.1(@types/node@25.9.13):
     dependencies:
       '@cloudflare/workers-types': 5.20261210.1
       '@cspotcode/source-map-support': 0.8.1
@@ -10337,7 +10337,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@16.5.2(@babel/core@7.29.19)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.2(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.2
       '@next/safe-image-optimization': 0.0.5
@@ -10347,7 +10347,7 @@ snapshots:
       postcss: 8.5.23
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      styled-jsx: 5.1.6(@babel/core@7.29.19)(react@19.3.1)
+      styled-jsx: 5.1.6(@babel/core@8.1.7)(react@19.3.1)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.5.2
       '@next/swc-darwin-x64': 16.5.2
@@ -11236,12 +11236,12 @@ snapshots:
     dependencies:
       anynum: 1.0.1
 
-  styled-jsx@5.1.6(@babel/core@7.29.19)(react@19.3.1):
+  styled-jsx@5.1.6(@babel/core@8.1.7)(react@19.3.1):
     dependencies:
       client-only: 0.0.1
       react: 19.3.1
     optionalDependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 8.1.7
 
   sugarss@5.0.2(postcss@8.5.35):
     dependencies:
@@ -11739,18 +11739,18 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261210.1
       '@cloudflare/workerd-windows-64': 1.20261210.1
 
-  wrangler@4.174.0(@types/node@25.9.13):
+  wrangler@4.175.0(@types/node@25.9.13):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261210.1)
       '@cloudflare/workers-types': 5.20261210.1
-      '@cloudflare/workers-utils': 0.65.0
+      '@cloudflare/workers-utils': 0.66.0
       '@cspotcode/source-map-support': 0.8.1
       '@types/yargs': 17.0.24
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261210.0(@types/node@25.9.13)
+      miniflare: 5.20261210.1(@types/node@25.9.13)
       path-to-regexp: 6.3.0
       undici: 8.13.1
       unenv: 2.0.0-rc.24
