@@ -85,11 +85,11 @@ importers:
         specifier: 8.0.4
         version: 8.0.4
       immer:
-        specifier: 11.2.14
-        version: 11.2.14
+        specifier: 11.2.15
+        version: 11.2.15
       jotai:
         specifier: 2.20.3
-        version: 2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
+        version: 2.20.3(@babel/core@8.1.7)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
       radash:
         specifier: 12.1.1
         version: 12.1.1
@@ -192,7 +192,7 @@ importers:
         version: 3.59.0(react@19.3.1)
       next:
         specifier: 16.5.2
-        version: 16.5.2(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.2(@babel/core@7.29.19)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -4107,8 +4107,8 @@ packages:
     resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
     engines: {node: '>= 4'}
 
-  immer@11.2.14:
-    resolution: {integrity: sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==}
+  immer@11.2.15:
+    resolution: {integrity: sha512-KbRz5Jw/RH4d3OYZrRLqoSLS6E7/8HP2MN31oxO9ZnLaWgEEHIyR7cByB+JbfTCrir4m3CYsP079x5FVYMN7ug==}
 
   import-fresh@2.0.0:
     resolution: {integrity: sha512-eZ5H8rcgYazHbKC3PG4ClHNykCSxtAhxSSEM+2mb+7evD2CKF5V7c0dNum7AdpDh0ZdICwZY9sRSn8f+KH96sg==}
@@ -9926,7 +9926,7 @@ snapshots:
 
   ignore@7.0.17: {}
 
-  immer@11.2.14: {}
+  immer@11.2.15: {}
 
   import-fresh@2.0.0:
     dependencies:
@@ -10154,9 +10154,9 @@ snapshots:
 
   jose@6.3.1: {}
 
-  jotai@2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1):
+  jotai@2.20.3(@babel/core@8.1.7)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1):
     optionalDependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 8.1.7
       '@babel/template': 8.1.5
       '@types/react': 19.3.4
       react: 19.3.1
@@ -10337,7 +10337,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@16.5.2(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.2(@babel/core@7.29.19)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.2
       '@next/safe-image-optimization': 0.0.5
@@ -10347,7 +10347,7 @@ snapshots:
       postcss: 8.5.23
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      styled-jsx: 5.1.6(@babel/core@8.1.7)(react@19.3.1)
+      styled-jsx: 5.1.6(@babel/core@7.29.19)(react@19.3.1)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.5.2
       '@next/swc-darwin-x64': 16.5.2
@@ -11236,12 +11236,12 @@ snapshots:
     dependencies:
       anynum: 1.0.1
 
-  styled-jsx@5.1.6(@babel/core@8.1.7)(react@19.3.1):
+  styled-jsx@5.1.6(@babel/core@7.29.19)(react@19.3.1):
     dependencies:
       client-only: 0.0.1
       react: 19.3.1
     optionalDependencies:
-      '@babel/core': 8.1.7
+      '@babel/core': 7.29.19
 
   sugarss@5.0.2(postcss@8.5.35):
     dependencies:
