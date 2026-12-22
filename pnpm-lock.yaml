@@ -73,8 +73,8 @@ importers:
         specifier: 10.78.2
         version: 10.78.2(react@19.3.1)
       '@tabler/icons-react':
-        specifier: 3.59.0
-        version: 3.59.0(react@19.3.1)
+        specifier: 3.60.0
+        version: 3.60.0(react@19.3.1)
       chroma-js:
         specifier: 3.3.0
         version: 3.3.0
@@ -188,8 +188,8 @@ importers:
         specifier: 8.3.18
         version: 8.3.18(react@19.3.1)
       '@tabler/icons-react':
-        specifier: 3.59.0
-        version: 3.59.0(react@19.3.1)
+        specifier: 3.60.0
+        version: 3.60.0(react@19.3.1)
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2559,13 +2559,13 @@ packages:
   '@swc/types@0.1.28':
     resolution: {integrity: sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==}
 
-  '@tabler/icons-react@3.59.0':
-    resolution: {integrity: sha512-k/S/Zg63ev0F4OjJba7GmwYizExSORBFmE/iMf5ZJeQa8EycCoMOBWNBL8uxVDqBm2jOTY4qniOoRswVN+Cllw==}
+  '@tabler/icons-react@3.60.0':
+    resolution: {integrity: sha512-A9FnJKTUQV76akd5hs+v6VdyJYa7fm6lJqzHAuRovCnB2a0S4F9CaM5awhazHiP9JSGk+hGHBj4WZs0X7g5MEQ==}
     peerDependencies:
       react: '>= 16'
 
-  '@tabler/icons@3.59.0':
-    resolution: {integrity: sha512-NKtHK6GgS2Q6ZwG7PuWyW4omrB57EgxfU202OM6SH6HYff176egrf9k990Q9Ccz7FODPfEMMaA+iPqN6jNiM+w==}
+  '@tabler/icons@3.60.0':
+    resolution: {integrity: sha512-2oeGU2JMCYa8H4jBDmXYRywgKJokKq649wlYFK4M0u0yCYciPKNTujL8O+ENF/wIqviI3nECRvv9s5Yy7nrjhQ==}
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -8121,12 +8121,12 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@tabler/icons-react@3.59.0(react@19.3.1)':
+  '@tabler/icons-react@3.60.0(react@19.3.1)':
     dependencies:
-      '@tabler/icons': 3.59.0
+      '@tabler/icons': 3.60.0
       react: 19.3.1
 
-  '@tabler/icons@3.59.0': {}
+  '@tabler/icons@3.60.0': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
