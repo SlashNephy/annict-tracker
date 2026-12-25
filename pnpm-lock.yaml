@@ -43,8 +43,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@cloudflare/workers-types':
-        specifier: 4.20260702.1
-        version: 4.20260702.1
+        specifier: 5.20261217.1
+        version: 5.20261217.1
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -89,7 +89,7 @@ importers:
         version: 11.2.15
       jotai:
         specifier: 2.20.3
-        version: 2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
+        version: 2.20.3(@babel/core@8.1.7)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
       radash:
         specifier: 12.1.1
         version: 12.1.1
@@ -192,7 +192,7 @@ importers:
         version: 3.61.0(react@19.3.1)
       next:
         specifier: 16.5.3
-        version: 16.5.3(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.3(@babel/core@7.29.19)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -850,9 +850,6 @@ packages:
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
-
-  '@cloudflare/workers-types@4.20260702.1':
-    resolution: {integrity: sha512-mOhf5TUEB1m2vPrxtqoIGfz0fUC9xyxRDx5gWHy5s+OCo6dcV+g7wI1R7gYCMFohhqF/2y2xeKVwMwCJjfn/WA==}
 
   '@cloudflare/workers-types@5.20261217.1':
     resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
@@ -6657,8 +6654,6 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261217.1':
     optional: true
 
-  '@cloudflare/workers-types@4.20260702.1': {}
-
   '@cloudflare/workers-types@5.20261217.1': {}
 
   '@cloudflare/workers-utils@0.67.1':
@@ -10154,9 +10149,9 @@ snapshots:
 
   jose@6.3.1: {}
 
-  jotai@2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1):
+  jotai@2.20.3(@babel/core@8.1.7)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1):
     optionalDependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 8.1.7
       '@babel/template': 8.1.5
       '@types/react': 19.3.4
       react: 19.3.1
@@ -10337,7 +10332,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next@16.5.3(@babel/core@8.1.7)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.3(@babel/core@7.29.19)(@types/node@25.9.13)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
@@ -10347,7 +10342,7 @@ snapshots:
       postcss: 8.5.23
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      styled-jsx: 5.1.6(@babel/core@8.1.7)(react@19.3.1)
+      styled-jsx: 5.1.6(@babel/core@7.29.19)(react@19.3.1)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.5.3
       '@next/swc-darwin-x64': 16.5.3
@@ -11236,12 +11231,12 @@ snapshots:
     dependencies:
       anynum: 1.0.1
 
-  styled-jsx@5.1.6(@babel/core@8.1.7)(react@19.3.1):
+  styled-jsx@5.1.6(@babel/core@7.29.19)(react@19.3.1):
     dependencies:
       client-only: 0.0.1
       react: 19.3.1
     optionalDependencies:
-      '@babel/core': 8.1.7
+      '@babel/core': 7.29.19
 
   sugarss@5.0.2(postcss@8.5.35):
     dependencies:
