@@ -85,8 +85,8 @@ importers:
         specifier: 8.0.4
         version: 8.0.4
       immer:
-        specifier: 11.2.16
-        version: 11.2.16
+        specifier: 11.2.26
+        version: 11.2.26
       jotai:
         specifier: 2.20.3
         version: 2.20.3(@babel/core@7.29.19)(@babel/template@8.1.5)(@types/react@19.3.4)(react@19.3.1)
@@ -4107,8 +4107,8 @@ packages:
     resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
     engines: {node: '>= 4'}
 
-  immer@11.2.16:
-    resolution: {integrity: sha512-6bHcAbK1Wi2iAzaFWu7BYJc0h8GZPRjl30oMsdsWMJEdgi/2T3FdNz+q2I+yXRvz6JXG9a1eTCMkdLUYXimp+w==}
+  immer@11.2.26:
+    resolution: {integrity: sha512-NHZ1azJ8XTJY0eShnZuSFlvWY+jwtmpx1J69sXHssT9Fl9teTT1en/Majtd/2Ya6JlQwdlwBgKXECybMjgPdqw==}
 
   import-fresh@2.0.0:
     resolution: {integrity: sha512-eZ5H8rcgYazHbKC3PG4ClHNykCSxtAhxSSEM+2mb+7evD2CKF5V7c0dNum7AdpDh0ZdICwZY9sRSn8f+KH96sg==}
@@ -9926,7 +9926,7 @@ snapshots:
 
   ignore@7.0.17: {}
 
-  immer@11.2.16: {}
+  immer@11.2.26: {}
 
   import-fresh@2.0.0:
     dependencies:
