@@ -18,7 +18,7 @@
     "@mantine/form": "8.3.18",
     "@mantine/hooks": "8.3.18",
     "@mantine/notifications": "8.3.18",
-    "@sentry/react": "10.78.2",
+    "@sentry/react": "10.78.3",
     "@tabler/icons-react": "3.62.0",
     "chroma-js": "3.3.1",
     "date-fns": "4.4.0",
